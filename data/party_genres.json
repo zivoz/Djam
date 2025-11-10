@@ -1,0 +1,11 @@
+{
+  "mizrahi": ["mizrahi", "israeli pop", "israeli rock"],
+  "pop": ["pop", "soft pop", "synthpop", "art pop", "pop soul"],
+  "rnb": ["r&b", "alternative r&b", "retro soul", "neo soul", "indie soul"],
+  "edm": ["edm", "dance", "eurodance", "big room", "tropical house", "house", "tech house", "trance", "tribal house", "bass house"],
+  "hiphop": ["hip hop", "rap", "old school hip hop", "southern hip hop", "east coast hip hop", "gangster rap", "french rap", "italian trap"],
+  "latin": ["latin", "reggaeton", "latin pop", "moombahton"],
+  "lounge": ["lounge", "acid jazz"],
+  "indie": ["indie", "indie rock", "bedroom pop", "jangle pop", "art pop"],
+  "freestyle": []
+}
